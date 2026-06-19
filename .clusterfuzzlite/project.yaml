@@ -1,0 +1,5 @@
+language: c++
+main_repo: .
+sanitizers:
+  - address
+  - undefined
