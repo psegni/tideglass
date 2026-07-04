@@ -21,4 +21,4 @@ No network access is needed. ClusterFuzzLite can build the harnesses with `.clus
 
 ## Author
 
-Segni Bultossa <segnibultossa97@gmail.com>
+psegni <segnibultossa97@gmail.com>

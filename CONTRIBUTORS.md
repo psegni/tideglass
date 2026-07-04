@@ -1,3 +1,3 @@
 # Contributors
 
-- Segni Bultossa <segnibultossa97@gmail.com>
+- psegni <segnibultossa97@gmail.com>
